@@ -1,0 +1,21 @@
+{
+  "@@locale": "ar",
+  "appTitle": "مذكّرات التذكير",
+  "darkMode": "الوضع الليلي",
+  "lightMode": "الوضع النهاري",
+  "language": "اللغة",
+  "notifications": "الإشعارات",
+  "about": "حول",
+  "searchPressed": "زر البحث تم الضغط عليه",
+  "notesPlaceholder": "📒 هنا سيتم عرض الملاحظات قريباً",
+  "noteTextTitle": "✏️ كتابة ملاحظة",
+  "noteVideoTitle": "🎥 ملاحظة فيديو",
+  "noteAudioTitle": "🎙️ ملاحظة صوت",
+  "textNote": "كتابية",
+  "videoNote": "فيديو",
+  "audioNote": "صوت",
+  "textNoteHint": "أدخل ملاحظتك هنا...",
+  "recordVideo": "تسجيل فيديو",
+  "enterNoteTitle": "أدخل عنوان الملاحظة",
+  "micPermissionDenied": "تم رفض إذن الميكروفون"
+}

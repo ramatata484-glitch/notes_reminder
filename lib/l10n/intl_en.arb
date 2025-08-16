@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appTitle": "Notes Reminder",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "language": "Language",
+  "notifications": "Notifications",
+  "about": "About",
+  "searchPressed": "Search button pressed",
+  "notesPlaceholder": "📒 Notes will be displayed here soon",
+  "noteTextTitle": "✏️ Text Note",
+  "noteVideoTitle": "🎥 Video Note",
+  "noteAudioTitle": "🎙️ Audio Note",
+  "textNote": "Text",
+  "videoNote": "Video",
+  "audioNote": "Audio",
+  "textNoteHint": "Enter your note here...",
+  "recordVideo": "Record Video",
+  "enterNoteTitle": "Enter note title",
+  "micPermissionDenied": "Microphone permission denied"
+}
